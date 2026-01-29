@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/babel">
+        function Nav() {
+            return <div id="span" >
+                <a href="">menu</a>  
+            </div>
+        }
+        function Header() {
+            return <div id="myheader">
+             <Logo/>
+               <div id="nav">
+                <Nav />
+                <Nav />
+                <Nav />
+            </div> 
+            </div>
+        }
+
+        function LeftMenu() {
+            return <div id="leftmenu">
+                <ul>
+                    <li>1</li>
+                    <li>2</li>
+                    <li>3</li>
+                    <li>4</li>
+                    <li>5</li>
+                </ul>
+            </div>
+        }
+         function Main() {
+            return <div id="main">
+             <Card1/>
+            <Card2/>
+            </div>
+        }
+function Footer(){
+    return <div id = "footer">
+        <p>Contacts</p>
+        <p>Avout</p>
+        </div>
+}
+
+function Logo()
+{
+return <div id = "logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="logo"></img>
+    </div>
+}
+function Card1()
+{
+return <div id = "card">
+    <img src="https://applefun.com.ua/upload/2024-09/0-apple-iphone-16-pro-max-256gb-black-titanium1725969018.webp" alt=""></img>
+    <p>Apple iPhone 16 Pro Max — флагманский смартфон 2024 года с увеличенным 6,9-дюймовым OLED-дисплеем Super Retina XDR, титановым корпусом и процессором A18 Pro. Основные улучшения включают кнопку управления камерой Camera Control, сверхширокоугольную камеру 48 Мп, увеличенное время автономной работы и максимальную производительность для ИИ-функций Apple Intelligence. </p>
+    </div>
+}
+function Card2()
+{
+return <div id = "card">
+    <img src="https://www.notebookcheck-ru.com/fileadmin/_processed_/a/6/csm_iPhone_17_Pro_Max_a73a35c70e.jpg" alt=""></img>
+    <p>iPhone 17 Pro Max (2025) — флагманский смартфон Apple, оснащенный 6,9-дюймовым экраном Super Retina XDR (120 Гц, до 3000 нит) и чипом A19 Pro. Основные особенности: система камер с тремя 48 Мп сенсорами, 12 ГБ ОЗУ, титановый корпус, улучшенное охлаждение и увеличенная автономность. Главным отличием является фронтальная камера 18–24 Мп и 48 Мп телеобъектив. </p>
+    </div>
+}
+    </script>
+
+</head>
+
+<body>
+    <div id="root"> </div>
+    <script type="text/babel">
+
+        ReactDOM.createRoot(document.getElementById("root")).render(
+            <div>
+                <Header/>
+                <LeftMenu/>
+                <Main/>
+                <Footer/>
+            </div>
+
+        );
+
+    </script>
+</body>
+
+</html>
